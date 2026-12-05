@@ -14,6 +14,24 @@ Sources:
 The ChatGPT chats "Helpii" and "Berlin cool photos" have not been read. When
 the owner supplies them, add their decisions here with their own source tag.
 
+## The canvas (APPROVED by the owner, 5 Dec 2026)
+
+The profile is one artwork, read top to bottom like a map:
+
+```
+CHAPTER   one image across 9 tiles (3 x 3)
+CORRIDOR  one row of 3 Reels from the same art world
+CHAPTER   next image, 9 tiles
+CORRIDOR  3 Reels
+```
+
+- Approved mockup: chapter 1 = against-gravity (upside down), corridor = three
+  latex/velvet/brass portraits, chapter 2 = after-the-sun profile, corridor = hat,
+  latex, velvet portraits. The owner: "I love this".
+- Never mix real-life photos (events, selfies, slides) with the art world.
+- Real life goes to Stories only, never the grid.
+- Corridor Reels always post in threes, so chapters stay aligned.
+
 ## What the owner asked for
 
 - Creative director role: plan, make and post. [OWNER 2026-12-05]
