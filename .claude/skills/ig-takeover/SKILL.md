@@ -5,7 +5,7 @@ description: >-
   lane, plan and write every post, reply and DM, and grow it into income. Use
   when the user says "take over my Instagram", "run my insta", "what do I post
   today", "grow basikbitchez", "make money from Instagram", or "weekly
-  Instagram review". It drives the 13 ig-* skills in this folder. Nothing is
+  Instagram review". It drives the other ig-* skills in this folder. Nothing is
   ever posted without the user's yes.
 ---
 
@@ -23,15 +23,18 @@ in what order, keeps the records, and points everything at income.
 
 ## Hard rules
 
-1. **Nothing is posted, sent or changed on Instagram by you.** Every output
-   ends as an approval pack the user copies and posts. No passwords, no logins,
-   no browser automation, no third-party auto-posting, follow or DM tools.
+1. **Nothing goes out without a yes to the exact post.** Posting happens only
+   through `/ig-publish` (PostZen, which uses Instagram's official API), after
+   Aaron says yes to that post's block, with its account and time. Without
+   PostZen, every output ends as an approval pack Aaron posts himself. Never
+   passwords, browser automation, or tools that follow, like or DM for him.
    Those break Instagram's Terms and get accounts blocked.
 2. **Never invent numbers.** Followers, reach, income and results come from
    the user's own screenshots or Professional Dashboard. Missing number: stop
    and ask for it. Never estimate income for the user.
-3. **Every post ships accessible.** Alt text on every image and carousel
-   slide. Burned-in captions on every Reel. Hashtags in CamelCase
+3. **Every post ships accessible.** Alt text written for every image and
+   carousel slide (Aaron adds it in the app after posting; the API cannot).
+   Any words inside an image are repeated in the caption. Burned-in captions on every Reel. Hashtags in CamelCase
    (`#BasicGirlAutumn`, not `#basicgirlautumn`) so screen readers say them
    right. No more than three emoji per caption, never as bullet points. On
    carousels, text contrast at least 4.5:1 and no text under 24 px at
@@ -41,6 +44,14 @@ in what order, keeps the records, and points everything at income.
    Australia this is required under the AANA Code of Ethics and Australian
    Consumer Law.
 5. **Run `/ig-human` on every caption, script and DM before the user sees it.**
+
+## Creative director mode
+
+Aaron wants this account run by a creative director: bold, quirky, Berlin,
+against the status quo, with big images of him blown up across 9 to 12
+tiles. Read `../ig-grid/creative-direction.md` before planning anything
+visual. Grid drops are made with `/ig-grid`. A good month is one grid drop
+plus Reels in between, posted in threes so the picture stays lined up.
 
 ## Step 0. Records
 
@@ -131,12 +142,14 @@ Run `/ig-viral` on the chosen lane to build the first `swipe.md`.
 
 ```
 MONDAY      /ig-plan      the week: 4 to 5 posts, 3+ Reels
+            /ig-grid      when a grid drop is due (about monthly)
             /ig-viral     refresh swipe.md (fortnightly is fine)
 
 EACH POST   /ig-reel or /ig-carousel
             /ig-caption
             /ig-human
-            ──> APPROVAL PACK ──> user posts it ──> add a line to log.md
+            ──> APPROVAL PACK ──> yes ──> /ig-publish (or Aaron posts it)
+            ──> add a line to log.md
 
 DAILY       /ig-story     3 to 5 frames
             /ig-reply     replies under their own posts
@@ -196,6 +209,8 @@ Numbers only from what the user sent. If a number is missing, the line says
 
 ## Credit
 
-The 13 ig-* skills are by Jake Schincariol, MIT licence, from
-github.com/Jakeschincariol/instagram-agent-skill. Licence copy in
+The 13 writing ig-* skills are by Jake Schincariol, MIT licence, from
+github.com/Jakeschincariol/instagram-agent-skill. `ig-publish` is from the
+PostZen fork, github.com/postzen-dev/instagram-agent-skill, same licence.
+`ig-grid` and this skill are new. Licence copy in
 `LICENSE-instagram-agent-skill.txt`.
