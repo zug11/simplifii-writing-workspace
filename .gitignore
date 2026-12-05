@@ -40,3 +40,6 @@ yarn-error.log*
 /outputs/
 /work/
 *.tsbuildinfo
+
+# Instagram account records (private: this repo is public)
+.claude/instagram/
