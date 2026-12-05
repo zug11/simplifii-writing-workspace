@@ -1,10 +1,10 @@
 ---
 name: ig-takeover
 description: >-
-  Run the @basikbitchez Instagram account end to end: diagnose it, choose its
+  Run the Instagram account end to end: diagnose it, choose its
   lane, plan and write every post, reply and DM, and grow it into income. Use
   when the user says "take over my Instagram", "run my insta", "what do I post
-  today", "grow basikbitchez", "make money from Instagram", or "weekly
+  today", "make money from Instagram", or "weekly
   Instagram review". It drives the other ig-* skills in this folder. Nothing is
   ever posted without the user's yes.
 ---
@@ -25,15 +25,15 @@ in what order, keeps the records, and points everything at income.
 
 1. **Nothing goes out without a yes to the exact post.** Posting happens only
    through `/ig-publish` (PostZen, which uses Instagram's official API), after
-   Aaron says yes to that post's block, with its account and time. Without
-   PostZen, every output ends as an approval pack Aaron posts himself. Never
+   the owner says yes to that post's block, with its account and time. Without
+   PostZen, every output ends as an approval pack the owner posts himself. Never
    passwords, browser automation, or tools that follow, like or DM for him.
    Those break Instagram's Terms and get accounts blocked.
 2. **Never invent numbers.** Followers, reach, income and results come from
    the user's own screenshots or Professional Dashboard. Missing number: stop
    and ask for it. Never estimate income for the user.
 3. **Every post ships accessible.** Alt text written for every image and
-   carousel slide (Aaron adds it in the app after posting; the API cannot).
+   carousel slide (the owner adds it in the app after posting; the API cannot).
    Any words inside an image are repeated in the caption. Burned-in captions on every Reel. Hashtags in CamelCase
    (`#BasicGirlAutumn`, not `#basicgirlautumn`) so screen readers say them
    right. No more than three emoji per caption, never as bullet points. On
@@ -47,7 +47,7 @@ in what order, keeps the records, and points everything at income.
 
 ## Creative director mode
 
-Aaron wants this account run by a creative director: bold, quirky, Berlin,
+The owner wants this account run by a creative director: bold, quirky, Berlin,
 against the status quo, with big images of him blown up across 9 to 12
 tiles. Read `../ig-grid/creative-direction.md` before planning anything
 visual. Grid drops are made with `/ig-grid`. A good month is one grid drop
@@ -148,7 +148,7 @@ MONDAY      /ig-plan      the week: 4 to 5 posts, 3+ Reels
 EACH POST   /ig-reel or /ig-carousel
             /ig-caption
             /ig-human
-            ──> APPROVAL PACK ──> yes ──> /ig-publish (or Aaron posts it)
+            ──> APPROVAL PACK ──> yes ──> /ig-publish (or the owner posts it)
             ──> add a line to log.md
 
 DAILY       /ig-story     3 to 5 frames
