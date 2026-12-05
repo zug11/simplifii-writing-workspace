@@ -156,7 +156,8 @@ DAILY       /ig-story     3 to 5 frames
             /ig-comment   5 comments on accounts in the plan
             /ig-dm        only for people who wrote first
 
-SUNDAY      /ig-audit     the week's posts
+SUNDAY      /ig-algorithm refresh Instagram's rules, read the week, set one test
+            /ig-audit     the week's posts
             update baseline.md and money.md, check the money ladder
 ```
 
